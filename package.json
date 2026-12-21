@@ -1,0 +1,63 @@
+{
+  "name": "smearjs",
+  "version": "0.1.0",
+  "description": "Fine-grained reactive UI library: signals update the exact Nrl node or property, no virtual DOM, no browser DOM, no runtime dependencies.",
+  "type": "module",
+  "license": "BSD-3-Clause",
+  "keywords": [
+    "signals",
+    "reactive",
+    "ui",
+    "nrl",
+    "native",
+    "no-vdom"
+  ],
+  "sideEffects": false,
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE.md"
+  ],
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./lazy": "./src/lazy/index.js",
+    "./scheduler": "./src/scheduler/index.js",
+    "./worker": "./src/worker/index.js",
+    "./network": "./src/network/index.js",
+    "./service-worker": "./src/service-worker/index.js",
+    "./compiler": "./src/compiler/index.js",
+    "./router": "./src/router/index.js",
+    "./json": "./src/json/index.js",
+    "./hmr": "./src/hmr/index.js",
+    "./jsx-runtime": {
+      "types": "./src/jsx-runtime.d.ts",
+      "default": "./src/jsx-runtime.js"
+    },
+    "./jsx-dev-runtime": {
+      "types": "./src/jsx-runtime.d.ts",
+      "default": "./src/jsx-dev-runtime.js"
+    },
+    "./package.json": "./package.json",
+    "./lwlaf": "./src/lwlaf/index.js",
+    "./web": {
+      "types": "./src/web/index.d.ts",
+      "default": "./src/web/index.js"
+    },
+    "./web/bridge": "./src/web/bridge.js",
+    "./web/webview": "./src/web/webview.js",
+    "./web/node": {
+      "types": "./src/web/node.d.ts",
+      "default": "./src/web/node.js"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "types": "./src/index.d.ts",
+  "engines": {
+    "node": ">=22"
+  }
+}
